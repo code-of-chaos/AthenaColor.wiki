@@ -23,12 +23,13 @@ text = ForeNest.GoldenRod(
 print(text)
 ```
 
-Or find exact function:
+Or find the exact function:
 ```python
 from AthenaColor.Help import example_nested
 example_nested()
 ```
 
+---
 ## Inline Example:
 
 Copy directly
@@ -51,8 +52,32 @@ f"""{Fore.GoldenRod}{Style.Italic}Hello there!{Style.NoItalic}{Style.NoForegroun
 print(text)
 ```
 
-Or find exact function:
+Or find the exact function:
 ```python
 from AthenaColor.Help import example_inline
 example_inline()
+```
+
+---
+## custom RGB Example:
+Copy directly
+```python
+from AthenaColor import (  
+    ForeNest,  
+    BackNest,  
+    rgb  
+)  
+
+color1 = rgb(r=86, g=54, b=251)  
+color2 = rgb(214,124,61)  
+
+text = ForeNest.custom(BackNest.custom("This is a custom color",color=color2),color=color1)  
+
+print(text)
+```
+
+Or find the exact function:
+```python
+from AthenaColor.Help import example_rgb
+example_rgb()
 ```
