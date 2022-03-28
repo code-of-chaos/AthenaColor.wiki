@@ -1,5 +1,5 @@
 # Full list of all predefined HTML colors
-- <span style=color:Maroon                  >█</span> - **Maroon** :
+- <span style=color:maroon                  >█</span> - **Maroon** :
   `rgb(128,0,0)`
 
 - <span style=color:DarkRed                 >█</span> - **DarkRed** :
